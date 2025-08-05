@@ -1,0 +1,19 @@
+name: LGYLoginPlugin
+version: 1.0
+main: com.example.lgylogin.paper.LGYLoginPlugin
+authors: [Your Name]
+description: A login plugin for Paper server
+website: https://lgycompany.online
+
+# 命令注册
+commands:
+  register:
+    description: Register a new account
+    usage: /<command> <password>
+  login:
+    description: Login to your account
+    usage: /<command> <password>
+
+# 可选：定义插件依赖
+# depend: [OtherPlugin]
+# softdepend: [OtherSoftPlugin]
